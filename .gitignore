@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+# Ren'Py build products in the test fixture
+tests/fixtures/**/*.rpyc
+tests/fixtures/**/cache/
+tests/fixtures/**/log.txt
+tests/fixtures/**/traceback.txt
+tests/fixtures/**/errors.txt
+tests/fixtures/**/lint.txt
+tests/fixtures/**/saves/
+tests/fixtures/**/zz_renpy_mcp_bridge.rpy
